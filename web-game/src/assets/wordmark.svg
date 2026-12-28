@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 76" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffef2"/>
+      <stop offset=".47" stop-color="#fff0b7"/>
+      <stop offset=".48" stop-color="#ffda79"/>
+      <stop offset=".88" stop-color="#ffb958"/>
+      <stop offset="1" stop-color="#fff49c"/>
+    </linearGradient>
+    <path id="spark" d="M-1-7H1V-3H2V-2H3V-1H7V1H3V2H2V3H1V7H-1V3H-2V2H-3V1H-7V-1H-3V-2H-2V-3H-1Z"/>
+    <g id="another" fill-rule="evenodd">
+      <path d="M53 17V9H54V7H55V6H60V7H61V9H62V17H60V13H55V17ZM55 11H60V9H59V8H56V9H55Z"/>
+      <path d="M67 17V6H69V8H70V9H71V10H72V11H73V12H74V6H76V17H74V15H73V14H72V13H71V12H70V11H69V17Z"/>
+      <path d="M81 8H82V7H83V6H88V7H89V8H90V15H89V16H88V17H83V16H82V15H81ZM83 9V14H84V15H87V14H88V9H87V8H84V9Z"/>
+      <path d="M95 6H105V8H101V17H99V8H95Z"/>
+      <path d="M110 6H112V10H117V6H119V17H117V12H112V17H110Z"/>
+      <path d="M124 6H132V8H126V10H131V12H126V15H132V17H124Z"/>
+      <path d="M138 17V6H145V7H146V8H147V11H146V12H145V14H146V15H147V17H145V16H144V14H143V13H140V17ZM140 8V11H144V10H145V9H144V8Z"/>
+    </g>
+    <path id="r" fill-rule="evenodd" d="M0 0H17V1H19V3H21V11H19V13H16V15H18V18H20V21H22V23H24V26H17V25H15V22H13V19H11V16H8V23H10V26H0V23H2V3H0ZM8 4V12H13V11H15V5H13V4Z"/>
+    <g id="trabler" fill-rule="evenodd">
+      <path d="M12 21H39V30H36V28H35V26H29V49H32V52H19V49H22V26H16V28H15V30H12Z"/>
+      <use href="#r" transform="translate(41 23) scale(.92 1)"/>
+      <path d="M65 49V46H67V40H69V34H71V28H73V23H81V28H83V34H85V40H87V46H89V49H79V46H81V43H73V46H75V49ZM74 39H80V35H79V31H78V29H76V31H75V35H74Z"/>
+      <path d="M91 23H108V24H110V26H112V33H110V35H108V36H111V38H113V46H111V48H109V49H91V46H93V26H91ZM99 27V34H104V33H106V28H104V27ZM99 38V45H105V44H107V39H105V38Z"/>
+      <path d="M116 23H127V26H124V45H130V43H131V40H135V49H116V46H118V26H116Z"/>
+      <path d="M138 23H158V31H155V29H154V27H146V34H151V32H154V40H151V38H146V45H154V43H155V41H158V49H138V46H140V26H138Z"/>
+      <use href="#r" transform="translate(161 21) scale(1.1 1.19)"/>
+    </g>
+    <g id="trim">
+      <path d="M20 11H48V12H20Z M31 62H83V63H31Z M55 61H80V62H55Z M85 62H91V63H85Z"/>
+      <use href="#spark" transform="translate(41 11.5) scale(.64)"/>
+      <use href="#spark" transform="translate(29 62.5) scale(.4)"/>
+      <use href="#spark" transform="translate(84 62.5) scale(.52)"/>
+    </g>
+  </defs>
+  <use href="#another" y="1" stroke="#15154a" stroke-width="2"/>
+  <use href="#another" fill="#fff8d9"/>
+  <use href="#trabler" y="3" stroke="#161044" stroke-width="3" fill="#161044"/>
+  <use href="#trabler" stroke="#161044" stroke-width="3" fill="#161044"/>
+  <use href="#trabler" y="2" fill="#b14d3a"/>
+  <use href="#trabler" y="1" fill="#ec8543"/>
+  <use href="#trabler" fill="url(#gold)"/>
+  <g fill="#ffda83">
+    <use href="#trim"/>
+    <use href="#trim" transform="translate(200) scale(-1 1)"/>
+    <use href="#spark" transform="translate(100 62.5) scale(1.45 1.16)"/>
+    <use href="#spark" transform="translate(8 42) scale(.54)"/>
+    <use href="#spark" transform="translate(193 33) scale(.45)"/>
+  </g>
+  <g fill="#fffdea">
+    <use href="#spark" transform="translate(100 62.5) scale(.92 .82)"/>
+    <use href="#spark" transform="translate(13 21) scale(.9)"/>
+    <use href="#spark" transform="translate(154 24) scale(.65)"/>
+    <use href="#spark" transform="translate(58 36) scale(.45)"/>
+    <use href="#spark" transform="translate(184 49) scale(.8)"/>
+  </g>
+</svg>

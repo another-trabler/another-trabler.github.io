@@ -1,0 +1,6 @@
+# Local, unmodified Essentials distribution
+/reference/
+
+/web-game/node_modules/
+/web-game/dist/
+*.log

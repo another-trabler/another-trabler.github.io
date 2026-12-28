@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  background: #06091f;
+  color: #fff4cf;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  position: relative;
+  width: min(100%, 215dvh);
+  height: 100dvh;
+  margin-inline: auto;
+  overflow: hidden;
+  background: #090e38;
+}
+
+#game {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+}
+
+h1 {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(98%, 106dvh);
+  margin: 0;
+  pointer-events: none;
+}
+
+h1 img {
+  display: block;
+  width: 100%;
+}
+
+[role="status"] {
+  position: absolute;
+  inset: 65% 1rem auto;
+  margin: 0;
+  text-align: center;
+}
